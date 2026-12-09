@@ -1,5 +1,11 @@
 # ⚽ La Liga Match Predictor (2000–2026)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://naeem-laliga-predictor.streamlit.app)
+
+**▶ Try it live: [naeem-laliga-predictor.streamlit.app](https://naeem-laliga-predictor.streamlit.app)**
+(Pick two teams and get home win / draw / away win probabilities. If the app has
+been asleep, click "wake up" and wait about 30 seconds.)
+
 Predicts the result of a La Liga match (**home win, draw or away win**) from
 25 years of historical results, using Elo ratings and each team's recent form.
 The model is tested honestly on matches it never saw, and compared with simple
